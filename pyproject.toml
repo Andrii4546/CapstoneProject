@@ -1,0 +1,27 @@
+[project]
+name = "capstoneproject"
+version = "0.1.0"
+description = "AI Capstone: RAG, agents, LinkedIn post generation with evaluation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langchain-chroma>=0.2.0",
+    "langchain-openai>=0.2.0",
+    "langgraph>=0.2.0",
+    "chromadb>=0.5.0",
+    "streamlit>=1.28.0",
+    "pypdf>=5.0.0",
+    "python-dotenv>=1.0.0",
+    "openai-whisper>=20231117",
+    "tiktoken>=0.5.0",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+capstone = "main:main"
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
